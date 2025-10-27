@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@drawable/quiz_gradient_background">
+
+    <TextView
+        android:id="@+id/question_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Question will appear here..."
+        android:textColor="#FFEB3B"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="#6F8892"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="sans-serif-medium"
+        android:elevation="4dp"/>
+
+    <Button
+        android:id="@+id/option_one_button"
+        style="@style/QuizOptionButton"
+        android:text="Option 1" />
+
+    <Button
+        android:id="@+id/option_two_button"
+        style="@style/QuizOptionButton"
+        android:text="Option 2"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/option_three_button"
+        style="@style/QuizOptionButton"
+        android:text="Option 3"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/restart_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Restart Quiz"
+        android:enabled="false"
+        android:layout_marginTop="32dp"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:fontFamily="sans-serif-medium"
+        android:backgroundTint="#597989"
+        android:elevation="6dp"
+        android:shape="rectangle"
+        android:gravity="center" />
+</LinearLayout>
+
